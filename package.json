@@ -1,0 +1,24 @@
+{
+  "name": "transferencia-clara",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal de Transferencia Clara: acompañamiento para transferencias digitales entre particulares en Santa Rosa, La Pampa.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node scripts/verificar.js",
+    "lint": "node scripts/verificar.js",
+    "probar": "node scripts/probar-local.js",
+    "e2e": "node scripts/e2e-local.js",
+    "verificar": "node scripts/verificar.js && node scripts/auditar-seguridad.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  }
+}

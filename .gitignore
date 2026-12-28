@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/*.json
+data/*.tmp
+data/secreto.txt
+uploads/*
+!uploads/.gitkeep
+.vercel
+.DS_Store
+*.log
+npm-debug.log*
+.tmp/
+tmp/
+coverage/
+.cache/
